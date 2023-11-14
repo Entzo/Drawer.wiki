@@ -39,6 +39,13 @@ To craft a stripped drawer you need the following
 * 1 Plank
 * 1 Stripped Log
 
+# Build
+This mod was built with [MCreator](https://mcreator.net) but you can also use
+
+* [Java Development Kit (JDK)](https://www.oracle.com/java/technologies/downloads/)
+* [Gradle](https://gradle.org)
+
+
 To craft a stripped drawer you open your crafting table and put the 7 screws around except the top middle and put a stripped log on the top middle and a plank in the center
 
 ![Crafting recipe](https://cdn.modrinth.com/data/MxQJZHGa/images/d08bec94fc8a86ce50f15c0e645999568b56223d.png)
