@@ -5,6 +5,14 @@
 * Simple
 * Multiple wood types 
 
+# Prerequisites
+
+To install mods, you will need either of these installed 
+
+* [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/)
+* [Fabric](https://fabricmc.net)
+    * [Fabric API](https://modrinth.com/mod/fabric-api) (Reqiured when using fabric)
+
 # Installation
 
 Just drag and drop the jar file to the mods folder which is normally at
