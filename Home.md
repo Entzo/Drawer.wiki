@@ -33,7 +33,7 @@ To craft a normal drawer you need the following
 
 To craft a normal drawer you open your crafting table & put the 7 screws around except the top middle & put a log on the top middle & a plank in the center
 
-![Crafting recipe](https://cdn.modrinth.com/data/MxQJZHGa/images/18513ba014e3a30b00d8d19f472552d8c98a052c.png)
+![Crafting recipe](https://cdn.modrinth.com/data/MxQJZHGa/images/46e8f54ce2478c7fe77498dbdd2a2ef7595e491a.gif)
 
 To craft a stripped drawer you need the following
 
@@ -44,7 +44,7 @@ To craft a stripped drawer you need the following
 
 To craft a stripped drawer you open your crafting table & put the 7 screws around except the top middle & put a stripped log on the top middle & a plank in the center
 
-![Crafting recipe](https://cdn.modrinth.com/data/MxQJZHGa/images/d08bec94fc8a86ce50f15c0e645999568b56223d.png)
+![Crafting recipe](https://cdn.modrinth.com/data/MxQJZHGa/images/a78edc38892154ac6b91cfdcb598f722f5d8ec04.gif)
 
 To smelt a screw you need the following
 
