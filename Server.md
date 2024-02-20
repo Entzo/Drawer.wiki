@@ -1,8 +1,9 @@
-## Fabric/Quilt version is extremly unstable on Fabric/Quilt Minecraft server & can crash the server!!!
+**Fabric/Quilt version is extremly unstable on Fabric/Quilt Minecraft server & can crash the server!!!**
 
 # Setting up with Aternos
 Aternos is a free Minecraft hosting provider supported on Bedrock & Java
- 
+
+## Steps 
 1 Create a server
 
 2 Go to [Aternos](https://aternos.org/)
