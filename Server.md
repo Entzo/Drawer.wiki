@@ -22,7 +22,7 @@ Aternos is a free Minecraft hosting provider supported on Bedrock & Java
 
 9 Click on Install button
 
-# Self host
+# Setting up by self hosting
 Self hosting a Minecraft server is free and gives you full control
 
 Instructions coming soon
