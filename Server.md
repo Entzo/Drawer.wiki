@@ -25,4 +25,31 @@ Aternos is a free Minecraft hosting provider supported on Bedrock & Java
 # Setting up by self hosting
 Self hosting a Minecraft server is free and gives you full control
 
-Instructions coming soon
+## Prerequisites
+* A computer with 2GB of ram & a decent CPU
+* [Java](https://www.java.com/download/) 
+* Internet connection (Optional)
+
+## Steps
+1 Download [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) or [Neoforge](https://neoforged.net/) installer
+2 Open install jar
+3 Select "install server"
+4 (Optional) Change install path
+5 Open folder where you installed Forge or Neoforge server & click on:
+* run.bat (Windows)
+* run.sh (Linux)
+6 Open eula.txt & replace "eula=false" to "eula=true"
+7 Open:
+* run.bat (Windows)
+* run.sh (Linux) 
+
+You just made a modded lan server with Drawer, that means you can play with poeple in the same IP address
+
+## Install Drawer & other mods on you locally hosted server
+1 Download [Drawer](https://modrinth.com/mod/drawer) mod
+2 Move Drawer or other mods to the mods folder in the server folder
+
+## Port forwarding (Optional)
+To play with poeple in a different IP address you must port forward
+
+Here is a great tutorial to port forward: https://www.hostinger.com/tutorials/how-to-port-forward-a-minecraft-server
