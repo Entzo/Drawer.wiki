@@ -48,7 +48,7 @@ Self hosting a Minecraft server is free and gives you full control
 * run.bat (Windows)
 * run.sh (Linux) 
 
-You just made a modded lan server with Drawer, that means you can play with poeple in the same IP address
+You just made a modded lan server with Drawer, that means you can play with People in the same IP address
 
 ## Install Drawer & other mods on you locally hosted server
 1 Download [Drawer](https://modrinth.com/mod/drawer) mod
@@ -56,6 +56,6 @@ You just made a modded lan server with Drawer, that means you can play with poep
 2 Move Drawer or other mods to the mods folder in the server folder
 
 ## Port forwarding (Optional)
-To play with poeple in a different IP address you must port forward
+To play with People in a different IP address you must port forward
 
 Here is a great tutorial to port forward: https://www.hostinger.com/tutorials/how-to-port-forward-a-minecraft-server
