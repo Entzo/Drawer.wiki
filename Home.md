@@ -64,6 +64,11 @@ Drawer mod is best for
 * Use for home base
 * Large amounts of storage
 
+# Credit
+Credit to [Aesterial-Arts](https://freesound.org/people/Aesterial-Arts/) for the [open](https://freesound.org/people/Aesterial-Arts/sounds/633915/) & [close](https://freesound.org/people/Aesterial-Arts/sounds/633838/) sounds
+
+[Open](https://freesound.org/people/Aesterial-Arts/sounds/633915/) & [close](https://freesound.org/people/Aesterial-Arts/sounds/633838/) sounds are licensed as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 # Build
 This mod was built with [MCreator](https://mcreator.net)
 
