@@ -50,7 +50,7 @@ Self hosting a Minecraft server is free and gives you full control
 
 You just made a modded lan server with Drawer, that means you can play with people in the same IP address
 
-## Install Drawer & other mods on you locally hosted server
+## Install Drawer & other mods on your locally hosted server
 1 Download [Drawer](https://modrinth.com/mod/drawer) mod
 
 2 Move Drawer or other mods to the mods folder in the server folder
