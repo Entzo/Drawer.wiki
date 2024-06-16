@@ -54,7 +54,7 @@ To smelt a screw you need the following
 
 To smelt a screw you will open your furnace & put an iron nugget & fuel source 
 
-![Smelting recipe](https://cdn.modrinth.com/data/MxQJZHGa/images/872567949996b9922d488cb8ba9ba555e8a07c10.png)
+![Smelting recipe](https://cdn.modrinth.com/data/MxQJZHGa/images/0034a27b6faf8c7596d0c80868071797413d3cb1.png)
 
 # Usage
 
